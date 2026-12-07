@@ -1,6 +1,6 @@
 # Hi, I'm Naledi 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&vCenter=true&width=640&lines=BSc+Student+(Computer+Science%2C+Maths+%26+Physics)+at+UWC;Software+Engineering+%26+Simulation+Builder;Python+%7C+Java+OOP+%7C+Computational+Modelling)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&vCenter=true&width=640&lines=BSc+Student+(Computer+Science%2C+Maths+%26+Physics)+at+UWC+;Software+Engineering+%26+Simulation+Builder;Python+%7C+Java+OOP+%7C+Computational+Modelling)](https://git.io/typing-svg)
 
 I'm a **BSc student at the University of the Western Cape (UWC)** 🇿🇦 majoring in **Computer Science, Mathematics, and Physics**, completing my final year in **2028** and graduating in **2029**. I combine software engineering, mathematics, and physics to build interactive simulations, real-time engines, and data-driven tools[cite: 5].
 
