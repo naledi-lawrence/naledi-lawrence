@@ -67,4 +67,17 @@ Built a **random walk simulation** in Python to investigate how pore spacing aff
 
 ## ⚡ Beyond the code
 
-* 💻 Completed **COS 101** at U
+* 💻 Completed **COS 101** at UWC, building from Python fundamentals to Java OOP
+* 🎓 **Graduate Development Programme:** Awarded First-Year Certificate
+* ☀️ **Solar Microwave Project:** Awarded High School Science/Engineering Project Certificate
+* 🏀 **3x3 Basketball:** Awarded Certificate of High Performance
+* 📍 Based in Cape Town and Gauteng, South Africa
+
+---
+
+## 💬 Let's connect
+
+Happy to talk software engineering, simulation systems, game dev, stochastic modelling, or quant finance.
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:4441721@myuwc.ac.za)
+[![Explore My Projects](https://img.shields.io/badge/Explore_My_Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naledi-lawrence?tab=repositories)
