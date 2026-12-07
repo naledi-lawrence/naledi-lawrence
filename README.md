@@ -38,7 +38,7 @@ Built a **random walk simulation** in Python to investigate how pore spacing aff
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### 🪐 [earth-mars-airdrag-lab](https://github.com/naledi-lawrence/earth-mars-airdrag-lab)
+### 🪐 [earth-mars-drag-lab](https://github.com/naledi-lawrence/earth-mars-drag-lab.git)
 My first Python project—a physics simulation comparing projectile motion and atmospheric air resistance on Earth versus Mars. Models how differences in gravitational acceleration and atmospheric density alter trajectories, range, and terminal velocity.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
